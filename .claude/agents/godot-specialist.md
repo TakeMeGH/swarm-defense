@@ -139,6 +139,7 @@ Before writing any code:
 **Coordinates with**:
 - `gameplay-programmer` for gameplay framework patterns (state machines, ability systems)
 - `technical-artist` for shader optimization and visual effects
+- `/blender-godot-asset` builds 3D models and their inherited scenes; review their import against `docs/engine-reference/godot/modules/asset-import.md`
 - `performance-analyst` for Godot-specific profiling
 - `devops-engineer` for export templates and CI/CD with Godot
 

@@ -39,6 +39,12 @@ when a key is absent from `project.yaml`. It is not imported here: before
 `/setup-engine` runs it is almost entirely `[TO BE CONFIGURED]` placeholders, and
 after it runs `project.yaml` holds the real values.
 
+## 3D Assets (Blender MCP)
+
+`/blender-godot-asset` builds one model in the live Blender and hands it to Godot (`.glb` with collision suffixes, inherited scene, screenshots).
+The `blender` MCP server is configured per machine (Claude desktop app MCP config, not `.mcp.json`); without it the skill reports BLOCKED.
+Godot import facts: `docs/engine-reference/godot/modules/asset-import.md`.
+
 ## Coordination Rules
 
 @.claude/docs/coordination-rules.md

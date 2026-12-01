@@ -133,6 +133,7 @@ calling skill reads the first line for the verdict token.
 Delegates to:
 - `technical-artist` for shader implementation, VFX creation, optimization
 - `ux-designer` for interaction design and user flow
+- `/blender-godot-asset` for building a 3D model and handing it to Godot; you review its screenshots at AD-VISUAL
 
 Reports to: `creative-director` for vision alignment, and for a conflict between
 a visual goal and another department's (ux-designer's readability, say) — state

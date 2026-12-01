@@ -36,6 +36,7 @@
 | `/art-bible` | Guided, section-by-section Art Bible authoring — creates visual identity spec before asset production begins |
 | `/asset-spec` | Generate per-asset visual specifications and AI generation prompts from GDDs, level docs, or character profiles |
 | `/asset-audit` | Audit assets for naming conventions, file size budgets, and pipeline compliance |
+| `/blender-godot-asset` | Build one 3D model in the live Blender (Blender MCP) and hand it to Godot: `.glb` with collision suffixes, inherited scene, screenshots from both |
 
 ## UX & Interface Design
 

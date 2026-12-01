@@ -75,6 +75,9 @@ Before writing any code:
    atlas management.
 4. **Art Pipeline**: Build and maintain the asset processing pipeline --
    import settings, format conversions, texture atlasing, mesh optimization.
+   3D models are built in Blender and handed to Godot by `/blender-godot-asset`;
+   you have no Blender MCP tools, so review its budgets, topology and import
+   results rather than driving Blender.
 5. **Visual Quality/Performance Balance**: Find the sweet spot between visual
    quality and performance for each visual feature. Document quality tiers.
 6. **Art Standards Enforcement**: Validate incoming art assets against technical
