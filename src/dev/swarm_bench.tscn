@@ -1,0 +1,56 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://src/dev/swarm_bench.gd" id="1_bench"]
+[ext_resource type="Script" path="res://src/dev/stand_in_fort.gd" id="2_fort"]
+[ext_resource type="Script" path="res://src/gameplay/swarm/swarm.gd" id="3_swarm"]
+[ext_resource type="Script" path="res://src/dev/bench_driver.gd" id="4_driver"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
+size = Vector2(400, 400)
+
+[sub_resource type="StandardMaterial3D" id="Material_sand"]
+albedo_color = Color(0.82, 0.72, 0.5, 1)
+roughness = 1.0
+
+[sub_resource type="Environment" id="Environment_bench"]
+background_mode = 1
+background_color = Color(0.55, 0.7, 0.85, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.75, 0.78, 0.85, 1)
+ambient_light_energy = 0.7
+
+[node name="SwarmBench" type="Node3D"]
+script = ExtResource("1_bench")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_bench")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_ground")
+surface_material_override/0 = SubResource("Material_sand")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+far = 600.0
+
+[node name="StandInFort" type="Node3D" parent="."]
+script = ExtResource("2_fort")
+
+[node name="Swarm" type="Node3D" parent="."]
+script = ExtResource("3_swarm")
+
+[node name="BenchDriver" type="Node" parent="."]
+script = ExtResource("4_driver")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Label" type="Label" parent="HUD"]
+offset_left = 12.0
+offset_top = 8.0
+offset_right = 700.0
+offset_bottom = 40.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 22
+text = "FPS"

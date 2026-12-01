@@ -1,0 +1,67 @@
+WAVE_START wave=5 t=0.1 counts=[3000, 180, 6] seconds=16.0 sides=East gold=1200 wall=60000
+WALL t=1 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-007-orbit-camera-and-hud/b/shot_02.png
+WALL t=2 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=3 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=4 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=5 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=6 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=7 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=8 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=9 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=10 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=11 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=12 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=13 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=14 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=0 blows=0 bolts=1 smashed=0
+WALL t=15 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=1 blows=0 bolts=2 smashed=0
+WALL t=16 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=4 blows=0 bolts=5 smashed=0
+WALL t=17 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=8 blows=0 bolts=8 smashed=0
+WALL t=18 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=14 blows=0 bolts=12 smashed=0
+WALL t=19 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=19 blows=0 bolts=13 smashed=0
+WALL t=20 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=25 blows=0 bolts=15 smashed=0
+WALL t=21 on_walls=0 climbed=0 inside=0 soldiers=80 lost=0 stabs=34 blows=0 bolts=19 smashed=0
+WALL t=22 on_walls=1 climbed=1 inside=0 soldiers=80 lost=0 stabs=44 blows=0 bolts=23 smashed=0
+WALL t=23 on_walls=0 climbed=2 inside=0 soldiers=80 lost=0 stabs=53 blows=0 bolts=30 smashed=0
+WALL t=24 on_walls=0 climbed=3 inside=0 soldiers=80 lost=0 stabs=62 blows=0 bolts=37 smashed=0
+WALL t=25 on_walls=0 climbed=3 inside=0 soldiers=80 lost=0 stabs=71 blows=0 bolts=41 smashed=0
+WALL t=26 on_walls=0 climbed=3 inside=0 soldiers=80 lost=0 stabs=79 blows=0 bolts=44 smashed=0
+WALL t=27 on_walls=0 climbed=3 inside=0 soldiers=80 lost=0 stabs=89 blows=0 bolts=47 smashed=0
+WALL t=28 on_walls=0 climbed=3 inside=0 soldiers=80 lost=0 stabs=99 blows=0 bolts=50 smashed=0
+WALL t=29 on_walls=0 climbed=3 inside=0 soldiers=80 lost=0 stabs=108 blows=0 bolts=54 smashed=0
+WALL t=30 on_walls=0 climbed=3 inside=0 soldiers=80 lost=0 stabs=118 blows=0 bolts=57 smashed=0
+WALL t=31 on_walls=1 climbed=6 inside=0 soldiers=80 lost=0 stabs=126 blows=1 bolts=61 smashed=0
+WALL t=32 on_walls=0 climbed=8 inside=0 soldiers=80 lost=0 stabs=135 blows=2 bolts=70 smashed=0
+WALL t=33 on_walls=0 climbed=12 inside=0 soldiers=80 lost=0 stabs=144 blows=4 bolts=79 smashed=0
+WALL t=34 on_walls=0 climbed=12 inside=0 soldiers=80 lost=0 stabs=153 blows=4 bolts=84 smashed=0
+WALL t=35 on_walls=0 climbed=13 inside=0 soldiers=80 lost=0 stabs=161 blows=5 bolts=89 smashed=0
+WALL t=36 on_walls=0 climbed=15 inside=0 soldiers=80 lost=0 stabs=170 blows=7 bolts=94 smashed=0
+WALL t=37 on_walls=2 climbed=21 inside=0 soldiers=80 lost=0 stabs=176 blows=11 bolts=99 smashed=0
+WALL t=38 on_walls=0 climbed=26 inside=0 soldiers=80 lost=0 stabs=183 blows=17 bolts=107 smashed=0
+WALL t=39 on_walls=0 climbed=28 inside=0 soldiers=80 lost=0 stabs=192 blows=18 bolts=113 smashed=0
+WALL t=40 on_walls=4 climbed=43 inside=0 soldiers=80 lost=0 stabs=196 blows=29 bolts=123 smashed=0
+WALL t=41 on_walls=3 climbed=57 inside=0 soldiers=80 lost=0 stabs=196 blows=46 bolts=135 smashed=0
+WALL t=42 on_walls=1 climbed=67 inside=0 soldiers=80 lost=0 stabs=201 blows=64 bolts=140 smashed=0
+WALL t=43 on_walls=4 climbed=80 inside=0 soldiers=80 lost=0 stabs=205 blows=70 bolts=151 smashed=0
+WALL t=44 on_walls=0 climbed=87 inside=0 soldiers=80 lost=0 stabs=209 blows=81 bolts=160 smashed=0
+WALL t=45 on_walls=1 climbed=92 inside=0 soldiers=80 lost=0 stabs=214 blows=86 bolts=167 smashed=0
+WALL t=46 on_walls=2 climbed=104 inside=0 soldiers=80 lost=0 stabs=221 blows=92 bolts=178 smashed=0
+WALL t=47 on_walls=0 climbed=114 inside=0 soldiers=80 lost=0 stabs=223 blows=105 bolts=187 smashed=0
+WALL t=48 on_walls=1 climbed=122 inside=0 soldiers=80 lost=0 stabs=229 blows=113 bolts=193 smashed=0
+WALL t=49 on_walls=1 climbed=130 inside=0 soldiers=80 lost=0 stabs=237 blows=120 bolts=202 smashed=0
+WALL t=50 on_walls=0 climbed=139 inside=0 soldiers=80 lost=0 stabs=244 blows=132 bolts=210 smashed=0
+WALL t=51 on_walls=9 climbed=158 inside=0 soldiers=80 lost=0 stabs=245 blows=152 bolts=220 smashed=0
+WALL t=52 on_walls=3 climbed=173 inside=0 soldiers=79 lost=1 stabs=245 blows=179 bolts=232 smashed=0
+WALL t=53 on_walls=34 climbed=226 inside=0 soldiers=78 lost=2 stabs=247 blows=207 bolts=241 smashed=0
+WALL t=54 on_walls=27 climbed=239 inside=0 soldiers=77 lost=3 stabs=249 blows=236 bolts=251 smashed=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-007-orbit-camera-and-hud/b/shot_55.png
+WALL t=55 on_walls=20 climbed=249 inside=0 soldiers=76 lost=4 stabs=251 blows=258 bolts=260 smashed=0
+WALL t=56 on_walls=11 climbed=259 inside=0 soldiers=75 lost=5 stabs=253 blows=280 bolts=269 smashed=0
+WALL t=57 on_walls=1 climbed=262 inside=0 soldiers=75 lost=5 stabs=257 blows=299 bolts=280 smashed=0
+WALL t=58 on_walls=1 climbed=271 inside=0 soldiers=75 lost=5 stabs=262 blows=316 bolts=292 smashed=0
+WALL t=59 on_walls=5 climbed=284 inside=0 soldiers=75 lost=5 stabs=265 blows=332 bolts=301 smashed=0
+WALL t=60 on_walls=2 climbed=294 inside=0 soldiers=75 lost=5 stabs=266 blows=356 bolts=308 smashed=0
+WALL t=61 on_walls=1 climbed=305 inside=0 soldiers=75 lost=5 stabs=269 blows=367 bolts=318 smashed=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-007-orbit-camera-and-hud/b/shot_62.png
+WALL t=62 on_walls=2 climbed=317 inside=0 soldiers=75 lost=5 stabs=272 blows=382 bolts=328 smashed=0
+BENCH_DONE t=63.0

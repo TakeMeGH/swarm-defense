@@ -1,0 +1,32 @@
+{
+	"_comment": "The HUD (story 007; design/game-brief.md Features item 7). refresh_seconds = how often the counters are re-read; message_seconds = how long an event message (a smashed turret, a refused build, placement or rock drop) stays, banner_seconds = how long the wave start and wave clear banners stay; both fade out over their last fade_seconds. warnings (ranked, the first that holds is shown): on_wall_climbers or more climbers on one compass wall; else the highest pile at least climbing_share of the wall height up; else the wall HP under cracking_share of its full HP; else under_attack_at_wall or more enemies at the wall foot (named by the side of the highest pile). sides = the compass wall names by side (0 North = -z, 1 East = +x, 2 South = +z, 3 West = -x from the fort centre). text = every word on screen, as format strings (%d a number, %s a word; the order of the values is fixed by hud.gd).",
+	"refresh_seconds": 0.2,
+	"message_seconds": 4.0,
+	"banner_seconds": 4.0,
+	"fade_seconds": 1.0,
+	"warnings": {"on_wall_climbers": 3, "climbing_share": 0.5, "cracking_share": 0.3, "under_attack_at_wall": 25},
+	"sides": ["North", "East", "South", "West"],
+	"text": {
+		"top_bar": "Wave %d      Gold %d      Wall %d / %d      Enemies %d      Kills %d      FPS %d",
+		"stats": "On the walls %d     Climbed up %d     Got inside %d     Turrets %d / %d (smashed %d)     Soldiers %d (lost %d)",
+		"build_phase": "Wave %d comes from %s in %d s     %s starts it now",
+		"wave_phase": "Wave %d from %s     %d / %d spawned",
+		"wave_started": "Wave %d is coming from %s!",
+		"wave_cleared": "Wave %d cleared!   +%d gold bonus",
+		"game_over": "THE WALL HAS FALLEN\nWave %d, %d kills.   Press %s to restart.",
+		"warn_on_wall": "They're on the %s wall!",
+		"warn_climbing": "They're climbing the %s wall!",
+		"warn_cracking": "The wall is cracking!",
+		"warn_under_attack": "The %s wall is under attack!",
+		"smashed": "They smashed the %s on the %s wall!",
+		"selected_turret": "Building %s (%d g, key %s): click an empty build spot.   Right-click cancels.",
+		"selected_troop": "Placing %s (%d g, key %s): click the top of a wall.   Right-click cancels.",
+		"selected_none": "Nothing selected: press a number key to pick, or click the ground outside a wall to drop rocks.",
+		"rocks_ready": "Rocks ready",
+		"rocks_cooling": "Rocks in %d s",
+		"key_item": "%s %s %d g",
+		"key_separator": "     ",
+		"start_help": "%s: start the wave",
+		"camera_help": "%s: pan     %s / %s: rotate     Wheel: zoom"
+	}
+}

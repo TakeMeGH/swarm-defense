@@ -1,0 +1,61 @@
+{
+	"_comment": "Swarm behaviour numbers (metres, seconds). First guesses taken from the concept prototype's config.",
+	"motion": {
+		"max_step": 0.05,
+		"speed_jitter": 0.08
+	},
+	"grid": {
+		"cell_size": 2.5
+	},
+	"crowd": {
+		"cell_cap": 6,
+		"stop_cap_multiplier": 2,
+		"slow_factor": 0.15,
+		"side_shuffle": 3.0,
+		"spread_start": 3,
+		"spread_speed": 1.4,
+		"spread_clamp": 3.0,
+		"spread_jitter": 0.6
+	},
+	"spawn": {
+		"radius_min": 104.0,
+		"radius_max": 114.0,
+		"side_spread_deg": 24.0,
+		"lanes_per_side": 2,
+		"lane_spread_deg": 5.0,
+		"lane_stray": 0.15,
+		"retries": 6
+	},
+	"pile": {
+		"spots": 3,
+		"spot_spacing": 0.75,
+		"layer_height": 0.9,
+		"climb_layers": 5,
+		"inset_layers": 3,
+		"layer_inset": 0.25,
+		"climb_speed": 2.5,
+		"fall_speed": 9.0,
+		"settle_speed": 3.0,
+		"arrive_distance": 1.3,
+		"top_margin": 0.2
+	},
+	"climbers": {
+		"_comment": "Climbers on the wall walk (story 005). land_lat = where one steps onto the wall walk (negative = outer edge); it fights a soldier within soldier_reach or a turret within turret_reach (metres along and across the walk) at its kind's troop_dps; otherwise it walks toward the nearest soldier or turret within seek metres along the wall at speed_share x its ground speed, stopping at approach_share x the reach, its lat spread by up to lat_spread so a crowd does not stand in one spot (keep approach_share x reach + lat_spread below each reach, or a climber can stop out of reach); after linger seconds with nothing to fight or walk to it jumps into the fort (spill damage, no gold).",
+		"land_lat": -3.2,
+		"soldier_reach": 1.2,
+		"turret_reach": 1.8,
+		"seek": 14.0,
+		"speed_share": 0.7,
+		"linger": 1.5,
+		"approach_share": 0.75,
+		"lat_spread": 0.25
+	},
+	"render": {
+		"hop_rate_walk": 10.0,
+		"hop_rate_pile": 16.0,
+		"shade_spread": 0.36,
+		"flash_time": 0.08,
+		"flash_color": [1.0, 1.0, 1.0],
+		"aabb_height": 40.0
+	}
+}

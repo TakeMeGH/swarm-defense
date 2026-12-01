@@ -1,0 +1,6 @@
+BUILD_REFUSED Not enough gold for Ballista (110 g)
+SPOT_CLICKED 37 s=174.8 lat=-1.0
+TURRETS t=1 built=19 smashed=0 in_flight=0 fired=0 debris=0 gold=50 pile=0,0,0.0
+TURRETS t=2 built=19 smashed=0 in_flight=0 fired=0 debris=0 gold=50 pile=0,0,0.0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-003-turrets-with-hp/f/shot_03.png
+TURRETS t=3 built=19 smashed=0 in_flight=0 fired=0 debris=0 gold=50 pile=0,0,0.0

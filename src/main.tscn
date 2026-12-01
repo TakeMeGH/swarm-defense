@@ -1,0 +1,74 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://src/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://src/gameplay/fort/fort_map.gd" id="2_fort"]
+[ext_resource type="Script" path="res://src/gameplay/swarm/swarm.gd" id="3_swarm"]
+[ext_resource type="Script" path="res://src/dev/bench_driver.gd" id="4_driver"]
+[ext_resource type="Script" path="res://src/gameplay/turrets/turret_slots.gd" id="5_turrets"]
+[ext_resource type="Script" path="res://src/gameplay/turrets/projectiles.gd" id="6_projectiles"]
+[ext_resource type="Script" path="res://src/gameplay/fx/debris.gd" id="7_debris"]
+[ext_resource type="Script" path="res://src/gameplay/state/game_state.gd" id="8_state"]
+[ext_resource type="Script" path="res://src/gameplay/waves/side_arrows.gd" id="9_arrows"]
+[ext_resource type="Script" path="res://src/gameplay/waves/wave_director.gd" id="10_director"]
+[ext_resource type="Script" path="res://src/gameplay/wall_troops/wall_troops.gd" id="11_troops"]
+[ext_resource type="Script" path="res://src/gameplay/turrets/rocks.gd" id="12_rocks"]
+[ext_resource type="Script" path="res://src/gameplay/camera/orbit_camera.gd" id="13_camera"]
+[ext_resource type="PackedScene" path="res://src/ui/hud/hud.tscn" id="14_hud"]
+
+[sub_resource type="Environment" id="Environment_main"]
+background_mode = 1
+background_color = Color(0.55, 0.7, 0.85, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.75, 0.78, 0.85, 1)
+ambient_light_energy = 0.7
+
+[node name="Main" type="Node3D"]
+process_mode = 3
+script = ExtResource("1_main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_main")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.819152, 0.469846, -0.32899, 0, 0.573576, 0.819152, 0.573576, -0.67101, 0.469846, 0, 0, 0)
+
+[node name="OrbitCamera" type="Camera3D" parent="."]
+current = true
+script = ExtResource("13_camera")
+
+[node name="FortMap" type="Node3D" parent="."]
+script = ExtResource("2_fort")
+
+[node name="Swarm" type="Node3D" parent="."]
+script = ExtResource("3_swarm")
+
+[node name="WallTroops" type="Node3D" parent="."]
+script = ExtResource("11_troops")
+
+[node name="TurretSlots" type="Node3D" parent="."]
+script = ExtResource("5_turrets")
+
+[node name="Projectiles" type="Node3D" parent="."]
+script = ExtResource("6_projectiles")
+
+[node name="Rocks" type="Node" parent="."]
+script = ExtResource("12_rocks")
+
+[node name="Debris" type="Node3D" parent="."]
+script = ExtResource("7_debris")
+
+[node name="GameState" type="Node" parent="."]
+script = ExtResource("8_state")
+
+[node name="SideArrows" type="Node3D" parent="."]
+script = ExtResource("9_arrows")
+
+[node name="WaveDirector" type="Node" parent="."]
+script = ExtResource("10_director")
+
+[node name="BenchDriver" type="Node" parent="."]
+script = ExtResource("4_driver")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Hud" parent="HUD" instance=ExtResource("14_hud")]

@@ -1,0 +1,15 @@
+{
+	"_comment": "The orbit camera (story 007; design/game-brief.md Controls: WASD pan, Q/E rotate, wheel zoom; Look and references: an angled orbit camera over the fort). It looks at a focus point on the ground from distance metres away, pitch_deg above the ground, from compass bearing yaw_deg (0 = south of the focus looking north, 90 = east of it looking west). start_* = where it starts. The pan keys move the focus relative to the view at pan_speed metres a second, kept within focus_limit metres of the fort centre; the rotate keys turn yaw at rotate_speed_deg degrees a second (rotate_left adds, rotate_right subtracts); each mouse wheel notch zooms zoom_step metres, kept between zoom_min and zoom_max. far = metres to the far clip plane. keys = physical key names as OS.find_keycode_from_string reads them. First guesses from the concept prototype.",
+	"start_focus": [0.0, 0.0],
+	"start_yaw_deg": 0.0,
+	"start_distance": 100.0,
+	"pitch_deg": 55.0,
+	"pan_speed": 40.0,
+	"focus_limit": 80.0,
+	"rotate_speed_deg": 92.0,
+	"zoom_step": 6.0,
+	"zoom_min": 25.0,
+	"zoom_max": 180.0,
+	"far": 600.0,
+	"keys": {"forward": "W", "left": "A", "back": "S", "right": "D", "rotate_left": "Q", "rotate_right": "E"}
+}

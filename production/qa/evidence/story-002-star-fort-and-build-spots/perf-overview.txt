@@ -1,0 +1,23 @@
+PERF t=1 fps=557 alive=181 climbed=0 logic_ms=0.15 logic_max=0.58 render_ms=0.32 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=2 fps=873 alive=379 climbed=0 logic_ms=0.29 logic_max=0.60 render_ms=0.32 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=3 fps=650 alive=577 climbed=0 logic_ms=0.53 logic_max=1.16 render_ms=0.38 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=4 fps=554 alive=778 climbed=0 logic_ms=0.73 logic_max=1.46 render_ms=0.42 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=5 fps=465 alive=976 climbed=0 logic_ms=0.95 logic_max=2.04 render_ms=0.48 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=6 fps=381 alive=1178 climbed=0 logic_ms=1.21 logic_max=3.24 render_ms=0.54 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=7 fps=350 alive=1373 climbed=0 logic_ms=1.46 logic_max=2.22 render_ms=0.60 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=8 fps=321 alive=1574 climbed=0 logic_ms=1.68 logic_max=2.39 render_ms=0.64 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=9 fps=275 alive=1773 climbed=0 logic_ms=1.99 logic_max=3.11 render_ms=0.72 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=10 fps=265 alive=1972 climbed=0 logic_ms=2.16 logic_max=4.22 render_ms=0.74 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=11 fps=244 alive=2171 climbed=0 logic_ms=2.37 logic_max=3.12 render_ms=0.79 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=12 fps=214 alive=2372 climbed=0 logic_ms=2.73 logic_max=4.32 render_ms=0.87 at_wall=11 foot_dmg=6 spill_dmg=0
+PERF t=13 fps=195 alive=2569 climbed=0 logic_ms=3.07 logic_max=6.71 render_ms=0.95 at_wall=69 foot_dmg=82 spill_dmg=0
+PERF t=14 fps=189 alive=2769 climbed=0 logic_ms=3.20 logic_max=4.08 render_ms=0.98 at_wall=108 foot_dmg=259 spill_dmg=0
+PERF t=15 fps=184 alive=2967 climbed=0 logic_ms=3.37 logic_max=3.96 render_ms=1.00 at_wall=167 foot_dmg=527 spill_dmg=0
+PERF t=16 fps=168 alive=3167 climbed=0 logic_ms=3.72 logic_max=6.22 render_ms=1.09 at_wall=205 foot_dmg=901 spill_dmg=0
+PERF t=17 fps=174 alive=3186 climbed=0 logic_ms=3.79 logic_max=8.79 render_ms=1.08 at_wall=255 foot_dmg=1367 spill_dmg=0
+PERF t=18 fps=173 alive=3186 climbed=0 logic_ms=3.83 logic_max=5.09 render_ms=1.10 at_wall=292 foot_dmg=1920 spill_dmg=0
+PERF t=19 fps=169 alive=3183 climbed=3 logic_ms=3.88 logic_max=8.59 render_ms=1.11 at_wall=326 foot_dmg=2518 spill_dmg=90
+PERF t=20 fps=169 alive=3178 climbed=8 logic_ms=3.86 logic_max=6.08 render_ms=1.11 at_wall=383 foot_dmg=3253 spill_dmg=240
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-002-star-fort-and-build-spots/r1/shot_20.png
+PERF t=21 fps=163 alive=3168 climbed=18 logic_ms=3.90 logic_max=5.28 render_ms=1.11 at_wall=395 foot_dmg=4019 spill_dmg=540
+PERF t=22 fps=173 alive=3155 climbed=32 logic_ms=3.77 logic_max=4.61 render_ms=1.07 at_wall=436 foot_dmg=4841 spill_dmg=960

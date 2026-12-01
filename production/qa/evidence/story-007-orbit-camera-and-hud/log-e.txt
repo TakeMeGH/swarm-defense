@@ -1,0 +1,28 @@
+WAVE_START wave=1 t=0.1 counts=[300, 0, 0] seconds=8.0 sides=West gold=1200 wall=6000
+WALL t=1 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=2 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=3 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=4 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=5 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=6 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=7 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=8 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=9 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=10 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=11 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=12 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=13 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=14 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=15 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=16 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=17 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=18 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=19 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=20 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=21 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WAVE_CLEAR wave=1 t=21.3 bonus=150 gold=1950 wall=6000 kills=300 climbed=0 inside=0 smashed=0 soldiers=0 lost=0
+WALL t=22 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=23 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-007-orbit-camera-and-hud/e/shot_24.png
+WALL t=24 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+BENCH_DONE t=25.0

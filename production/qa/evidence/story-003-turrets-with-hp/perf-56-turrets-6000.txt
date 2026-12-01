@@ -1,0 +1,32 @@
+PERF t=1 fps=474 alive=585 climbed=0 logic_ms=0.38 logic_max=1.11 render_ms=0.35 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=1 built=56 smashed=0 in_flight=0 fired=0 debris=0 gold=1200 pile=0,0,0.0
+PERF t=2 fps=384 alive=1227 climbed=0 logic_ms=1.04 logic_max=2.63 render_ms=0.49 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=2 built=56 smashed=0 in_flight=0 fired=0 debris=0 gold=1200 pile=0,0,0.0
+PERF t=3 fps=257 alive=1876 climbed=0 logic_ms=1.86 logic_max=4.00 render_ms=0.68 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=3 built=56 smashed=0 in_flight=0 fired=0 debris=0 gold=1200 pile=0,0,0.0
+PERF t=4 fps=190 alive=2507 climbed=0 logic_ms=2.78 logic_max=4.65 render_ms=0.89 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=4 built=56 smashed=0 in_flight=0 fired=0 debris=0 gold=1200 pile=0,0,0.0
+PERF t=5 fps=166 alive=3156 climbed=0 logic_ms=3.54 logic_max=6.59 render_ms=1.03 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=5 built=56 smashed=0 in_flight=1 fired=1 debris=0 gold=1200 pile=0,0,0.0
+PERF t=6 fps=146 alive=3778 climbed=0 logic_ms=4.18 logic_max=5.13 render_ms=1.15 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=6 built=56 smashed=0 in_flight=6 fired=7 debris=70 gold=1200 pile=0,0,0.0
+PERF t=7 fps=122 alive=4320 climbed=0 logic_ms=5.07 logic_max=8.87 render_ms=1.32 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=7 built=56 smashed=0 in_flight=9 fired=16 debris=517 gold=1200 pile=0,0,0.0
+PERF t=8 fps=110 alive=4862 climbed=0 logic_ms=5.62 logic_max=10.39 render_ms=1.44 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=8 built=56 smashed=0 in_flight=17 fired=36 debris=695 gold=1200 pile=0,0,0.0
+PERF t=9 fps=104 alive=5382 climbed=0 logic_ms=5.98 logic_max=9.12 render_ms=1.48 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=9 built=56 smashed=0 in_flight=24 fired=69 debris=677 gold=1200 pile=0,0,0.0
+PERF t=10 fps=95 alive=5892 climbed=0 logic_ms=6.77 logic_max=7.83 render_ms=1.67 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=10 built=56 smashed=0 in_flight=17 fired=98 debris=940 gold=1200 pile=0,0,0.0
+PERF t=11 fps=96 alive=5832 climbed=0 logic_ms=6.92 logic_max=8.67 render_ms=1.65 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=11 built=56 smashed=0 in_flight=27 fired=146 debris=698 gold=1200 pile=0,0,0.0
+PERF t=12 fps=84 alive=5670 climbed=0 logic_ms=7.62 logic_max=13.07 render_ms=1.85 at_wall=0 foot_dmg=0 spill_dmg=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-003-turrets-with-hp/a/shot_12.png
+TURRETS t=12 built=56 smashed=0 in_flight=29 fired=196 debris=1070 gold=1200 pile=0,0,0.0
+PERF t=13 fps=92 alive=5541 climbed=0 logic_ms=6.67 logic_max=8.07 render_ms=1.63 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=13 built=56 smashed=0 in_flight=24 fired=243 debris=852 gold=1200 pile=0,0,0.0
+PERF t=14 fps=100 alive=5332 climbed=0 logic_ms=6.46 logic_max=7.72 render_ms=1.60 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=14 built=56 smashed=0 in_flight=32 fired=307 debris=1237 gold=1200 pile=0,0,0.0
+PERF t=15 fps=93 alive=5182 climbed=0 logic_ms=6.64 logic_max=9.44 render_ms=1.66 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=15 built=56 smashed=0 in_flight=33 fired=378 debris=985 gold=1200 pile=0,0,0.0
+PERF t=16 fps=101 alive=5022 climbed=0 logic_ms=6.39 logic_max=12.06 render_ms=1.57 at_wall=0 foot_dmg=0 spill_dmg=0

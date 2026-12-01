@@ -52,13 +52,13 @@ Real trouble arrives at wave 3 (about 1,300 enemies from two sides, plus the fir
 *(inferred (strong))*
 
 ## Features
-- [ ] Swarm of thousands (swarmers, brutes, giants) that paths to the fort, piles up at the wall and climbs it
-- [ ] Star fort with 8 m wall tops and build spots along the outer side
-- [ ] Turrets with HP: archer, cannon, ballista
-- [ ] Soldiers on the wall: spearmen, swordsmen, crossbowmen, who fight climbers
-- [ ] Wall-foot tools: oil cauldron, wall blades, and your own rocks
-- [ ] Waves from 1-3 telegraphed sides, a build pause, gold, repair between waves
-- [ ] Orbit camera and a HUD (wave, gold, wall HP, enemies)
+- [x] Swarm of thousands (swarmers, brutes, giants) that paths to the fort, piles up at the wall and climbs it
+- [x] Star fort with 8 m wall tops and build spots along the outer side
+- [x] Turrets with HP: archer, cannon, ballista
+- [x] Soldiers on the wall: spearmen, swordsmen, crossbowmen, who fight climbers
+- [x] Wall-foot tools: oil cauldron, wall blades, and your own rocks
+- [x] Waves from 1-3 telegraphed sides, a build pause, gold, repair between waves
+- [x] Orbit camera and a HUD (wave, gold, wall HP, enemies)
 *(inferred (strong))*
 
 ## Keep

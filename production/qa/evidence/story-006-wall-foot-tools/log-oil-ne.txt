@@ -1,0 +1,42 @@
+TOOLS t=1 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=2 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=3 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=4 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=5 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=6 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=7 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=8 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=9 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=10 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=11 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=12 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=13 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+TOOLS t=14 pours=0 blade_cuts=0 rocks=1 rock_hits=6 cooldown=9.5
+TOOLS t=15 pours=0 blade_cuts=0 rocks=1 rock_hits=23 cooldown=8.5
+TOOLS t=16 pours=0 blade_cuts=0 rocks=1 rock_hits=23 cooldown=7.5
+TOOLS t=17 pours=0 blade_cuts=0 rocks=1 rock_hits=23 cooldown=6.5
+TOOLS t=18 pours=0 blade_cuts=1 rocks=1 rock_hits=23 cooldown=5.5
+TOOLS t=19 pours=1 blade_cuts=1 rocks=1 rock_hits=23 cooldown=4.5
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/b/shot_20.png
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/b/shot_20.png
+TOOLS t=20 pours=1 blade_cuts=3 rocks=1 rock_hits=23 cooldown=3.5
+TOOLS t=21 pours=1 blade_cuts=9 rocks=1 rock_hits=23 cooldown=2.5
+TOOLS t=22 pours=1 blade_cuts=10 rocks=1 rock_hits=23 cooldown=1.5
+TOOLS t=23 pours=1 blade_cuts=15 rocks=1 rock_hits=23 cooldown=0.5
+TOOLS t=24 pours=1 blade_cuts=24 rocks=2 rock_hits=23 cooldown=9.5
+TOOLS t=25 pours=1 blade_cuts=28 rocks=2 rock_hits=100 cooldown=8.5
+TOOLS t=26 pours=1 blade_cuts=31 rocks=2 rock_hits=100 cooldown=7.5
+TOOLS t=27 pours=2 blade_cuts=34 rocks=2 rock_hits=100 cooldown=6.5
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/b/shot_28.png
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/b/shot_28.png
+TOOLS t=28 pours=2 blade_cuts=40 rocks=2 rock_hits=100 cooldown=5.5
+TOOLS t=29 pours=2 blade_cuts=42 rocks=2 rock_hits=100 cooldown=4.5
+TOOLS t=30 pours=2 blade_cuts=48 rocks=2 rock_hits=100 cooldown=3.5
+TOOLS t=31 pours=2 blade_cuts=57 rocks=2 rock_hits=100 cooldown=2.5
+TOOLS t=32 pours=2 blade_cuts=67 rocks=2 rock_hits=100 cooldown=1.5
+TOOLS t=33 pours=2 blade_cuts=77 rocks=2 rock_hits=100 cooldown=0.5
+TOOLS t=34 pours=2 blade_cuts=87 rocks=3 rock_hits=187 cooldown=9.5
+TOOLS t=35 pours=3 blade_cuts=91 rocks=3 rock_hits=240 cooldown=8.5
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/b/shot_36.png
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/b/shot_36.png
+TOOLS t=36 pours=3 blade_cuts=102 rocks=3 rock_hits=240 cooldown=7.5

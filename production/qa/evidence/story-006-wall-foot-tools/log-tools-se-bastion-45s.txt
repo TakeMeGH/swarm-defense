@@ -1,0 +1,94 @@
+PERF t=1 fps=400 alive=149 climbed=0 logic_ms=0.12 logic_max=0.29 render_ms=0.27 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=1 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=2 fps=581 alive=347 climbed=0 logic_ms=0.30 logic_max=0.61 render_ms=0.31 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=2 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=3 fps=452 alive=547 climbed=0 logic_ms=0.56 logic_max=1.16 render_ms=0.37 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=3 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=4 fps=346 alive=746 climbed=0 logic_ms=0.86 logic_max=1.75 render_ms=0.45 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=4 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=5 fps=336 alive=946 climbed=0 logic_ms=1.06 logic_max=2.43 render_ms=0.47 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=5 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=6 fps=286 alive=1144 climbed=0 logic_ms=1.33 logic_max=1.92 render_ms=0.53 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=6 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=7 fps=270 alive=1343 climbed=0 logic_ms=1.55 logic_max=2.37 render_ms=0.57 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=7 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=8 fps=232 alive=1543 climbed=0 logic_ms=1.87 logic_max=4.03 render_ms=0.64 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=8 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=9 fps=219 alive=1742 climbed=0 logic_ms=2.08 logic_max=3.42 render_ms=0.68 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=9 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=10 fps=192 alive=1940 climbed=0 logic_ms=2.41 logic_max=4.39 render_ms=0.76 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=10 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=11 fps=183 alive=2135 climbed=0 logic_ms=2.57 logic_max=3.98 render_ms=0.77 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=11 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=12 fps=167 alive=2325 climbed=0 logic_ms=2.88 logic_max=5.63 render_ms=0.85 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=12 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=13 fps=159 alive=2515 climbed=0 logic_ms=3.12 logic_max=4.17 render_ms=0.90 at_wall=11 foot_dmg=8 spill_dmg=0
+ROCKS_DROPPED t=13.0 at=35.7,31.3 rocks=7 drops=1
+TOOLS t=13 pours=0 blade_cuts=0 rocks=1 rock_hits=0 cooldown=10.0
+PERF t=14 fps=148 alive=2682 climbed=0 logic_ms=3.35 logic_max=6.54 render_ms=0.93 at_wall=20 foot_dmg=40 spill_dmg=0
+TOOLS t=14 pours=0 blade_cuts=0 rocks=1 rock_hits=23 cooldown=9.0
+PERF t=15 fps=144 alive=2869 climbed=0 logic_ms=3.58 logic_max=4.50 render_ms=0.98 at_wall=45 foot_dmg=101 spill_dmg=0
+TOOLS t=15 pours=0 blade_cuts=0 rocks=1 rock_hits=23 cooldown=8.0
+PERF t=16 fps=135 alive=3053 climbed=0 logic_ms=3.96 logic_max=7.40 render_ms=1.04 at_wall=60 foot_dmg=210 spill_dmg=0
+TOOLS t=16 pours=0 blade_cuts=0 rocks=1 rock_hits=23 cooldown=7.0
+PERF t=17 fps=141 alive=3085 climbed=0 logic_ms=3.84 logic_max=5.55 render_ms=1.02 at_wall=66 foot_dmg=339 spill_dmg=0
+TOOLS t=17 pours=0 blade_cuts=0 rocks=1 rock_hits=23 cooldown=6.0
+PERF t=18 fps=133 alive=3068 climbed=0 logic_ms=4.08 logic_max=5.58 render_ms=1.09 at_wall=84 foot_dmg=490 spill_dmg=0
+TOOLS t=18 pours=0 blade_cuts=2 rocks=1 rock_hits=23 cooldown=5.0
+PERF t=19 fps=126 alive=3039 climbed=0 logic_ms=4.24 logic_max=8.34 render_ms=1.10 at_wall=89 foot_dmg=660 spill_dmg=0
+TOOLS t=19 pours=1 blade_cuts=4 rocks=1 rock_hits=23 cooldown=4.0
+PERF t=20 fps=133 alive=3017 climbed=0 logic_ms=3.98 logic_max=9.17 render_ms=1.05 at_wall=115 foot_dmg=853 spill_dmg=0
+TOOLS t=20 pours=1 blade_cuts=6 rocks=1 rock_hits=23 cooldown=3.0
+PERF t=21 fps=138 alive=2990 climbed=0 logic_ms=3.87 logic_max=4.94 render_ms=1.03 at_wall=118 foot_dmg=1081 spill_dmg=0
+TOOLS t=21 pours=1 blade_cuts=8 rocks=1 rock_hits=23 cooldown=2.0
+PERF t=22 fps=133 alive=2970 climbed=0 logic_ms=4.00 logic_max=6.50 render_ms=1.07 at_wall=131 foot_dmg=1316 spill_dmg=0
+TOOLS t=22 pours=1 blade_cuts=11 rocks=1 rock_hits=23 cooldown=1.0
+PERF t=23 fps=135 alive=2937 climbed=0 logic_ms=3.90 logic_max=5.97 render_ms=1.06 at_wall=136 foot_dmg=1584 spill_dmg=0
+ROCKS_DROPPED t=23.0 at=35.3,29.3 rocks=7 drops=2
+TOOLS t=23 pours=1 blade_cuts=16 rocks=2 rock_hits=23 cooldown=10.0
+PERF t=24 fps=135 alive=2831 climbed=0 logic_ms=3.83 logic_max=8.19 render_ms=1.01 at_wall=101 foot_dmg=1839 spill_dmg=0
+TOOLS t=24 pours=1 blade_cuts=20 rocks=2 rock_hits=106 cooldown=9.0
+PERF t=25 fps=144 alive=2808 climbed=0 logic_ms=3.57 logic_max=4.71 render_ms=0.96 at_wall=130 foot_dmg=2068 spill_dmg=0
+TOOLS t=25 pours=1 blade_cuts=22 rocks=2 rock_hits=106 cooldown=8.0
+PERF t=26 fps=147 alive=2782 climbed=0 logic_ms=3.57 logic_max=6.71 render_ms=0.97 at_wall=139 foot_dmg=2334 spill_dmg=0
+TOOLS t=26 pours=1 blade_cuts=27 rocks=2 rock_hits=106 cooldown=7.0
+PERF t=27 fps=139 alive=2736 climbed=0 logic_ms=3.71 logic_max=5.63 render_ms=1.01 at_wall=135 foot_dmg=2605 spill_dmg=0
+TOOLS t=27 pours=2 blade_cuts=32 rocks=2 rock_hits=106 cooldown=6.0
+PERF t=28 fps=141 alive=2707 climbed=0 logic_ms=3.63 logic_max=4.47 render_ms=1.01 at_wall=140 foot_dmg=2893 spill_dmg=0
+TOOLS t=28 pours=2 blade_cuts=38 rocks=2 rock_hits=106 cooldown=5.0
+PERF t=29 fps=142 alive=2680 climbed=1 logic_ms=3.60 logic_max=7.10 render_ms=0.98 at_wall=152 foot_dmg=3202 spill_dmg=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/a/shot_29.png
+TOOLS t=29 pours=2 blade_cuts=41 rocks=2 rock_hits=106 cooldown=4.0
+PERF t=30 fps=146 alive=2647 climbed=5 logic_ms=3.33 logic_max=4.09 render_ms=0.91 at_wall=156 foot_dmg=3535 spill_dmg=0
+TOOLS t=30 pours=2 blade_cuts=47 rocks=2 rock_hits=106 cooldown=3.0
+PERF t=31 fps=144 alive=2624 climbed=9 logic_ms=3.57 logic_max=6.14 render_ms=0.98 at_wall=174 foot_dmg=3885 spill_dmg=0
+TOOLS t=31 pours=2 blade_cuts=54 rocks=2 rock_hits=106 cooldown=2.0
+PERF t=32 fps=143 alive=2597 climbed=12 logic_ms=3.46 logic_max=6.18 render_ms=0.95 at_wall=183 foot_dmg=4293 spill_dmg=0
+TOOLS t=32 pours=2 blade_cuts=66 rocks=2 rock_hits=106 cooldown=1.0
+PERF t=33 fps=148 alive=2582 climbed=16 logic_ms=3.37 logic_max=4.89 render_ms=0.94 at_wall=197 foot_dmg=4774 spill_dmg=0
+ROCKS_DROPPED t=33.0 at=30.0,-35.3 rocks=7 drops=3
+TOOLS t=33 pours=2 blade_cuts=72 rocks=3 rock_hits=106 cooldown=10.0
+PERF t=34 fps=141 alive=2464 climbed=20 logic_ms=3.46 logic_max=7.22 render_ms=0.95 at_wall=174 foot_dmg=5257 spill_dmg=0
+TOOLS t=34 pours=2 blade_cuts=80 rocks=3 rock_hits=194 cooldown=9.0
+PERF t=35 fps=154 alive=2412 climbed=21 logic_ms=3.13 logic_max=5.57 render_ms=0.89 at_wall=174 foot_dmg=5732 spill_dmg=0
+TOOLS t=35 pours=3 blade_cuts=87 rocks=3 rock_hits=194 cooldown=8.0
+PERF t=36 fps=155 alive=2387 climbed=27 logic_ms=3.11 logic_max=4.37 render_ms=0.88 at_wall=171 foot_dmg=6172 spill_dmg=0
+TOOLS t=36 pours=3 blade_cuts=93 rocks=3 rock_hits=194 cooldown=7.0
+PERF t=37 fps=154 alive=2357 climbed=34 logic_ms=3.14 logic_max=5.95 render_ms=0.90 at_wall=176 foot_dmg=6645 spill_dmg=0
+TOOLS t=37 pours=3 blade_cuts=101 rocks=3 rock_hits=194 cooldown=6.0
+PERF t=38 fps=157 alive=2321 climbed=41 logic_ms=3.03 logic_max=4.23 render_ms=0.87 at_wall=213 foot_dmg=7181 spill_dmg=0
+TOOLS t=38 pours=3 blade_cuts=112 rocks=3 rock_hits=194 cooldown=5.0
+PERF t=39 fps=159 alive=2298 climbed=46 logic_ms=3.03 logic_max=6.01 render_ms=0.87 at_wall=237 foot_dmg=7873 spill_dmg=0
+TOOLS t=39 pours=3 blade_cuts=119 rocks=3 rock_hits=194 cooldown=4.0
+PERF t=40 fps=167 alive=2278 climbed=52 logic_ms=2.89 logic_max=3.65 render_ms=0.84 at_wall=232 foot_dmg=8547 spill_dmg=0
+TOOLS t=40 pours=3 blade_cuts=126 rocks=3 rock_hits=194 cooldown=3.0
+PERF t=41 fps=161 alive=2248 climbed=62 logic_ms=2.94 logic_max=4.11 render_ms=0.86 at_wall=251 foot_dmg=9234 spill_dmg=0
+TOOLS t=41 pours=3 blade_cuts=135 rocks=3 rock_hits=194 cooldown=2.0
+PERF t=42 fps=168 alive=2218 climbed=70 logic_ms=2.82 logic_max=3.69 render_ms=0.82 at_wall=255 foot_dmg=9962 spill_dmg=0
+TOOLS t=42 pours=3 blade_cuts=145 rocks=3 rock_hits=194 cooldown=1.0
+PERF t=43 fps=153 alive=2159 climbed=83 logic_ms=3.02 logic_max=4.26 render_ms=0.90 at_wall=240 foot_dmg=10693 spill_dmg=0
+ROCKS_DROPPED t=43.0 at=33.7,26.3 rocks=7 drops=4
+TOOLS t=43 pours=4 blade_cuts=153 rocks=4 rock_hits=194 cooldown=10.0
+PERF t=44 fps=171 alive=2063 climbed=89 logic_ms=2.63 logic_max=3.18 render_ms=0.79 at_wall=224 foot_dmg=11445 spill_dmg=0
+TOOLS t=44 pours=4 blade_cuts=159 rocks=4 rock_hits=268 cooldown=9.0
+PERF t=45 fps=163 alive=2031 climbed=96 logic_ms=2.72 logic_max=3.30 render_ms=0.83 at_wall=228 foot_dmg=12200 spill_dmg=0

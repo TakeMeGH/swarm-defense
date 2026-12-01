@@ -1,0 +1,7 @@
+TURRETS t=1 built=19 smashed=0 in_flight=0 fired=0 debris=0 gold=60 pile=0,0,0.0
+TURRET_HURT spot=39 amount=500 hp=0 kind=-1 smashed=1
+TURRETS t=2 built=19 smashed=1 in_flight=0 fired=0 debris=42 gold=60 pile=0,0,0.0
+SPOT_CLICKED 39 s=183.8 lat=-1.0
+TURRETS t=3 built=20 smashed=1 in_flight=0 fired=0 debris=22 gold=20 pile=0,0,0.0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-003-turrets-with-hp/e/shot_04.png
+TURRETS t=4 built=20 smashed=1 in_flight=0 fired=0 debris=0 gold=20 pile=0,0,0.0

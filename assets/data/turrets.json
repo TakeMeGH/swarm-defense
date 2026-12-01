@@ -1,0 +1,93 @@
+{
+	"_comment": "Turret kinds (story 003), keyed by their build hotkey (a key name); the order of 'kinds' is the kind index. cost in gold; hp = hit points (climbers smash a turret at 0); range = metres on the ground from the turret; cooldown = seconds between shots; damage per hit; color [r, g, b]. shot: projectile = a kind in projectiles.json; speed in m/s for a straight shot, or flight = fixed seconds in the air for a lobbed one (used when above 0); radius = metres round the aim point an arrow finds its enemy, a cannonball splashes, or either side of a bolt's line; knock = metres a splash pushes knockable enemies at its centre; pierce = most enemies a bolt's line hits (0 = all); line_length = metres the line runs on past the aim point. model: base parts stand on the pad, head parts turn to the target (their front is -z) round a point head_height above the pad, where shots leave; a part is shape box|cylinder|sphere of size [x, y, z] metres (a cylinder's or sphere's diameter is x, height y) at [x, y, z], shade > 0 lighter, < 0 darker than color. pad_lift = height of a pad's top above the wall top. disarm_key = the key that disarms (right-click does too). targeting: samples = enemies looked at per shot (the grid is the fall-back); retry = seconds before a turret with nothing in range looks again. smash: debris burst when a turret is smashed, count and power (m/s) in its colour, then dust; it settles on the wall top, so keep the power low enough that it stays there. type = which code runs the kind: shooter (keys 1-3: range, damage, shot), oil or blades (story 006: wall-foot tools, they reach only radius metres round the ground point at the wall foot below their spot, FortMap.spot_foot, and hang out over the wall's outer edge: model head_height 0, the head stands mount_in metres short of that foot point toward the pad, turned outward, and holds a pivot node pivot_height above it whose pivot parts tip or swing). oil: every retry seconds it counts the enemies piled at the wall foot within radius; at trigger or more it pours: damage to every enemy within radius at any pile height, knock-back knock, pour.bursts of debris [count, power, [r, g, b]] burst_lift above the foot, the pot tips tilt_deg out over tip_time seconds and back over back_time; then burning ground (a flat disc of colour and alpha, thickness metres thick) hurts everyone within radius burn.dps a second for burn.time seconds, fading; then it waits its cooldown. blades: every cooldown seconds it cuts every enemy at least min_height metres up the pile within radius for damage, and its arm swings across the wall face to swing_deg the other side (idle_swing_deg when it cut nothing). First guesses from the concept prototype.",
+	"pad_lift": 0.17,
+	"disarm_key": "Escape",
+	"targeting": {"samples": 300, "retry": 0.25},
+	"smash": {"count": 26, "power": 4.0, "dust_count": 16, "dust_power": 3.5, "dust_color": [0.55, 0.5, 0.45]},
+	"kinds": {
+		"1": {
+			"type": "shooter", "name": "Archer", "cost": 40, "hp": 150.0, "range": 32.0, "cooldown": 0.22, "damage": 14.0,
+			"color": [0.3, 0.68, 0.3],
+			"shot": {"projectile": "arrow", "speed": 75.0, "flight": 0.0, "radius": 0.9, "knock": 0.0, "pierce": 0, "line_length": 0.0},
+			"model": {
+				"head_height": 2.7,
+				"base": [
+					{"shape": "cylinder", "size": [1.5, 2.4, 1.5], "at": [0.0, 1.2, 0.0], "shade": 0.0}
+				],
+				"head": [
+					{"shape": "box", "size": [1.4, 0.25, 0.3], "at": [0.0, 0.0, -0.2], "shade": 0.3},
+					{"shape": "box", "size": [0.2, 0.2, 0.9], "at": [0.0, 0.0, -0.2], "shade": -0.3}
+				]
+			}
+		},
+		"2": {
+			"type": "shooter", "name": "Cannon", "cost": 90, "hp": 250.0, "range": 38.0, "cooldown": 2.2, "damage": 70.0,
+			"color": [0.28, 0.28, 0.32],
+			"shot": {"projectile": "ball", "speed": 0.0, "flight": 1.0, "radius": 4.0, "knock": 2.0, "pierce": 0, "line_length": 0.0},
+			"model": {
+				"head_height": 1.4,
+				"base": [
+					{"shape": "box", "size": [2.0, 1.0, 2.0], "at": [0.0, 0.5, 0.0], "shade": 0.25}
+				],
+				"head": [
+					{"shape": "sphere", "size": [1.5, 1.5, 1.5], "at": [0.0, 0.0, 0.0], "shade": 0.0},
+					{"shape": "box", "size": [0.6, 0.6, 1.9], "at": [0.0, 0.1, -0.95], "shade": -0.2}
+				]
+			}
+		},
+		"3": {
+			"type": "shooter", "name": "Ballista", "cost": 110, "hp": 220.0, "range": 44.0, "cooldown": 1.5, "damage": 55.0,
+			"color": [0.55, 0.38, 0.2],
+			"shot": {"projectile": "bolt", "speed": 60.0, "flight": 0.0, "radius": 0.6, "knock": 0.0, "pierce": 14, "line_length": 14.0},
+			"model": {
+				"head_height": 1.2,
+				"base": [
+					{"shape": "box", "size": [1.6, 0.8, 1.6], "at": [0.0, 0.4, 0.0], "shade": -0.2}
+				],
+				"head": [
+					{"shape": "box", "size": [0.45, 0.35, 2.8], "at": [0.0, 0.0, 0.0], "shade": 0.0},
+					{"shape": "box", "size": [2.8, 0.2, 0.3], "at": [0.0, 0.1, -1.0], "shade": 0.2}
+				]
+			}
+		},
+		"4": {
+			"type": "oil", "name": "Oil Cauldron", "cost": 80, "hp": 200.0, "cooldown": 8.0,
+			"color": [0.85, 0.45, 0.12],
+			"radius": 4.5, "damage": 70.0, "trigger": 8, "knock": 1.5, "retry": 0.3,
+			"burn": {"time": 4.0, "dps": 12.0, "color": [0.72, 0.28, 0.04], "alpha": 0.72, "thickness": 0.05},
+			"pour": {"tilt_deg": 80.0, "tip_time": 0.35, "back_time": 0.55, "burst_lift": 0.4,
+				"bursts": [[40, 7.0, [1.0, 0.55, 0.1]], [16, 5.0, [0.12, 0.1, 0.08]]]},
+			"model": {
+				"head_height": 0.0, "mount_in": 1.9, "pivot_height": 1.75,
+				"base": [],
+				"head": [
+					{"shape": "box", "size": [0.25, 1.9, 0.25], "at": [-0.95, 0.95, 0.0], "shade": -0.45},
+					{"shape": "box", "size": [0.25, 1.9, 0.25], "at": [0.95, 0.95, 0.0], "shade": -0.45},
+					{"shape": "box", "size": [2.2, 0.2, 0.22], "at": [0.0, 1.9, 0.0], "shade": -0.45},
+					{"shape": "box", "size": [0.8, 0.3, 0.8], "at": [0.0, 0.15, 0.0], "shade": 0.15}
+				],
+				"pivot": [
+					{"shape": "sphere", "size": [1.5, 1.28, 1.5], "at": [0.0, -0.7, 0.0], "shade": -0.78},
+					{"shape": "cylinder", "size": [1.16, 0.08, 1.16], "at": [0.0, -0.12, 0.0], "shade": 0.1}
+				]
+			}
+		},
+		"5": {
+			"type": "blades", "name": "Wall Blades", "cost": 100, "hp": 260.0, "cooldown": 0.5,
+			"color": [0.82, 0.85, 0.9],
+			"radius": 3.5, "damage": 24.0, "min_height": 0.5, "swing_deg": 65.0, "idle_swing_deg": 20.0,
+			"model": {
+				"head_height": 0.0, "mount_in": 0.65, "pivot_height": -0.4,
+				"base": [],
+				"head": [
+					{"shape": "box", "size": [0.7, 1.0, 0.7], "at": [0.0, 0.5, 0.6], "shade": -0.45}
+				],
+				"pivot": [
+					{"shape": "sphere", "size": [0.64, 0.64, 0.64], "at": [0.0, 0.0, 0.0], "shade": -0.3},
+					{"shape": "box", "size": [0.14, 3.8, 0.12], "at": [0.0, -1.9, 0.0], "shade": -0.15},
+					{"shape": "box", "size": [1.8, 0.55, 0.1], "at": [0.0, -3.6, 0.0], "shade": 0.1}
+				]
+			}
+		}
+	}
+}

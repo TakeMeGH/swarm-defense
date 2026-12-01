@@ -1,0 +1,7 @@
+{
+	"_comment": "Defaults of the bench scene's debug wave. counts: enemies per kind name; duration: seconds over which they spawn; sides: how many of side_angles_deg (degrees, 0 east, 90 south, -90 north) the packs come from. Bench args --swarmers= --brutes= --giants= --wave-time= --sides= override these.",
+	"counts": {"swarmer": 3000, "brute": 180, "giant": 6},
+	"duration": 16.0,
+	"sides": 3,
+	"side_angles_deg": [-90.0, 180.0, 0.0, 90.0]
+}

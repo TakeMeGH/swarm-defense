@@ -1,0 +1,23 @@
+{
+	"_comment": "One entry per enemy kind; array order is the kind index (0 swarmer, 1 brute, 2 giant). speed in m/s, *_dps per second, spill = wall damage when one climbs over the top, size [x,y,z] in metres, colour [r,g,b], max_instances = rows and MultiMesh capacity, hop_height = bobbing in metres. Optional key 'mesh' = res:// path of a .glb whose first mesh replaces the box. First guesses taken from the concept prototype.",
+	"kinds": [
+		{
+			"name": "swarmer", "hp": 20.0, "speed": 5.5, "wall_dps": 2.0, "troop_dps": 8.0,
+			"gold": 2, "spill": 30.0, "knockable": true, "climbs": true,
+			"size": [0.85, 1.2, 0.85], "color": [0.78, 0.09, 0.07],
+			"max_instances": 8000, "hop_height": 0.25
+		},
+		{
+			"name": "brute", "hp": 320.0, "speed": 2.6, "wall_dps": 14.0, "troop_dps": 30.0,
+			"gold": 15, "spill": 100.0, "knockable": true, "climbs": true,
+			"size": [1.7, 2.5, 1.7], "color": [0.3, 0.04, 0.1],
+			"max_instances": 1500, "hop_height": 0.12
+		},
+		{
+			"name": "giant", "hp": 4000.0, "speed": 2.2, "wall_dps": 70.0, "troop_dps": 150.0,
+			"gold": 150, "spill": 0.0, "knockable": false, "climbs": false,
+			"size": [3.4, 6.0, 3.4], "color": [0.16, 0.13, 0.12],
+			"max_instances": 120, "hop_height": 0.15
+		}
+	]
+}

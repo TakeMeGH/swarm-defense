@@ -1,0 +1,9 @@
+PERF t=1 fps=597 alive=145 climbed=0 logic_ms=0.11 logic_max=0.47 render_ms=0.27 at_wall=0 foot_dmg=0 spill_dmg=0
+WALL t=1 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+PERF t=2 fps=723 alive=343 climbed=0 logic_ms=0.31 logic_max=0.93 render_ms=0.32 at_wall=0 foot_dmg=0 spill_dmg=0
+BUILD_REFUSED Click the top of a wall to place Spearmen (troops go only on the wall)
+WALL t=2 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+PERF t=3 fps=520 alive=541 climbed=0 logic_ms=0.60 logic_max=1.47 render_ms=0.39 at_wall=0 foot_dmg=0 spill_dmg=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-005-soldiers-on-the-wall/c/shot_03.png
+WALL t=3 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+PERF t=4 fps=424 alive=741 climbed=0 logic_ms=0.86 logic_max=1.80 render_ms=0.44 at_wall=0 foot_dmg=0 spill_dmg=0

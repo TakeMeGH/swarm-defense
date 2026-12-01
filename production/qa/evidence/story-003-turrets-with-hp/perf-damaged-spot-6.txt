@@ -1,0 +1,11 @@
+PERF t=1 fps=677 alive=181 climbed=0 logic_ms=0.13 logic_max=0.36 render_ms=0.27 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=1 built=56 smashed=0 in_flight=0 fired=0 debris=0 gold=1200 pile=0,0,0.0
+PERF t=2 fps=727 alive=379 climbed=0 logic_ms=0.32 logic_max=0.65 render_ms=0.34 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRET_HURT spot=6 amount=100 hp=50 kind=0 smashed=0
+TURRETS t=2 built=56 smashed=0 in_flight=0 fired=0 debris=0 gold=1200 pile=0,0,0.0
+PERF t=3 fps=433 alive=579 climbed=0 logic_ms=0.65 logic_max=1.46 render_ms=0.47 at_wall=0 foot_dmg=0 spill_dmg=0
+TURRETS t=3 built=56 smashed=0 in_flight=0 fired=0 debris=0 gold=1200 pile=0,0,0.0
+PERF t=4 fps=405 alive=778 climbed=0 logic_ms=0.87 logic_max=1.98 render_ms=0.49 at_wall=0 foot_dmg=0 spill_dmg=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-003-turrets-with-hp/d/shot_04.png
+TURRETS t=4 built=56 smashed=0 in_flight=0 fired=0 debris=0 gold=1200 pile=0,0,0.0
+PERF t=5 fps=388 alive=977 climbed=0 logic_ms=1.02 logic_max=1.52 render_ms=0.50 at_wall=0 foot_dmg=0 spill_dmg=0

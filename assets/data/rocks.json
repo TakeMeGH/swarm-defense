@@ -1,0 +1,14 @@
+{
+	"_comment": "The player's own rocks (story 006; design/game-brief.md Hooks: rocks you drop yourself). With no turret kind and no squad armed, a left click on the ground outside the fort, past the wall's outer face (or a bastion platform's) and at most reach metres from it, drops count rocks, each landing within spread metres of the click. They are thrown from the outer edge of the nearest wall, launch_height metres above the wall top, each start moved by up to jitter [along the ground, up] metres, and land on their point after a flight time between flight [min, max] seconds on a ballistic path (projectile = a kind in projectiles.json, arc + splash). Each rock hurts every enemy within radius metres of where it lands, at any pile height, for damage, and pushes knockable ones up to knock metres. Free; cooldown = seconds before the next drop. First guesses from the concept prototype.",
+	"projectile": "rock",
+	"count": 7,
+	"spread": 3.5,
+	"reach": 12.0,
+	"damage": 90.0,
+	"radius": 2.2,
+	"knock": 1.5,
+	"cooldown": 10.0,
+	"launch_height": 1.5,
+	"jitter": [1.5, 1.2],
+	"flight": [0.45, 0.8]
+}

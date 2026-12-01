@@ -1,0 +1,29 @@
+{
+	"_comment": "Waves (story 004; design/game-brief.md Core loop, Challenge, First minute). first_build_time = seconds of the build pause before the first wave, build_time = before every later wave; start_key starts the next wave at once during a pause, restart_key reloads the game after the wall fell (key names as OS.find_keycode_from_string reads them). count_kinds = the enemy kind (enemies.json name) of each count column of a row. waves = one row per wave: [one count per count_kinds entry, spawn seconds, sides]; a wave's enemies spawn spread evenly over its spawn seconds, in packs, from that many compass sides picked at random (seeded). endless: after the last row, wave n has the last row's counts x scale^(n - rows) rounded, the last row's spawn seconds + spawn_seconds_per_wave x (n - rows), and the last row's sides. sides = the compass sides as [name, angle in degrees] (0 east, 90 south, -90 north; +z is south). arrows = the red ground arrows pointing in at the fort from the next wave's sides during the build pause: distance = metres from the fort centre to the arrow's middle, height = metres above the sand, thickness, shaft_width, shaft_length, head_width, head_length in metres, color [r, g, b] (unshaded), pulse = how much bigger they swell (fraction), pulse_rate in radians per second. First guesses from the concept prototype.",
+	"first_build_time": 30.0,
+	"build_time": 15.0,
+	"start_key": "Space",
+	"restart_key": "R",
+	"count_kinds": ["swarmer", "brute", "giant"],
+	"waves": [
+		[300, 0, 0, 8.0, 1],
+		[700, 16, 0, 10.0, 1],
+		[1300, 50, 1, 12.0, 2],
+		[2000, 100, 3, 14.0, 2],
+		[3000, 180, 6, 16.0, 3]
+	],
+	"endless": {"scale": 1.35, "spawn_seconds_per_wave": 4.0},
+	"sides": [["North", -90.0], ["East", 0.0], ["South", 90.0], ["West", 180.0]],
+	"arrows": {
+		"distance": 84.0,
+		"height": 0.25,
+		"thickness": 0.3,
+		"shaft_width": 3.0,
+		"shaft_length": 14.0,
+		"head_width": 8.0,
+		"head_length": 6.0,
+		"color": [0.95, 0.18, 0.12],
+		"pulse": 0.12,
+		"pulse_rate": 6.0
+	}
+}

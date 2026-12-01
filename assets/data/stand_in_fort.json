@@ -1,0 +1,30 @@
+{
+	"_comment": "Numbers for the stand-in star fort (story 001 only; story 002 replaces it). Metres. The fort sits at the origin, x east, +z south. half = half-size of the square between the bastions (wall centre line); bastion_shoulder = how far along each wall a bastion starts; bastion_tip = how far its point sticks out past the corner. Rock ring and boulders: boulders are [distance, angle in degrees, radius].",
+	"half": 20.0,
+	"bastion_shoulder": 9.0,
+	"bastion_tip": 10.0,
+	"wall_height": 5.0,
+	"wall_thickness": 8.0,
+	"wall_color": [0.72, 0.68, 0.6],
+	"foot_offset": 0.45,
+	"wall_margin": 0.4,
+	"keep_radius": 60.0,
+	"field_half": 125.0,
+	"flow_cell": 2.0,
+	"rock_ring": {
+		"inner": 62.0,
+		"outer": 70.0,
+		"wobble": 3.0,
+		"pass_offsets_deg": [-22.0, 22.0],
+		"pass_half_width": 6.0,
+		"side_angles_deg": [-90.0, 0.0, 90.0, 180.0],
+		"color": [0.42, 0.4, 0.38],
+		"min_height": 2.0,
+		"max_height": 5.0
+	},
+	"boulders": [
+		[52.0, -90.0, 4.0], [52.0, 0.0, 4.0], [52.0, 90.0, 4.0], [52.0, 180.0, 4.0],
+		[88.0, -135.0, 5.0], [88.0, -45.0, 5.0], [88.0, 45.0, 5.0], [88.0, 135.0, 5.0],
+		[82.0, -65.0, 3.5], [82.0, 25.0, 3.5], [82.0, 115.0, 3.5], [82.0, -155.0, 3.5]
+	]
+}

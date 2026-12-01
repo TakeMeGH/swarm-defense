@@ -1,0 +1,6 @@
+PERF t=1 fps=675 alive=0 climbed=0 logic_ms=0.02 logic_max=0.06 render_ms=0.25 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=1 wave=4 phase=BUILD wall=6000 gold=1200 kills=0 alive=0 spawned=0 sides=North+East+West
+PERF t=2 fps=1137 alive=0 climbed=0 logic_ms=0.02 logic_max=0.08 render_ms=0.25 at_wall=0 foot_dmg=0 spill_dmg=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-004-waves-gold-wall-hp/a/shot_02.png
+WAVE t=2 wave=4 phase=BUILD wall=6000 gold=1200 kills=0 alive=0 spawned=0 sides=North+East+West
+PERF t=3 fps=1207 alive=0 climbed=0 logic_ms=0.01 logic_max=0.05 render_ms=0.24 at_wall=0 foot_dmg=0 spill_dmg=0

@@ -1,0 +1,16 @@
+{
+	"_comment": "Debris cubes (story 003): death pops and blasts, one MultiMesh. max_instances = cubes alive at once (a burst past it is cut short); size = cube edge in metres, shrinking to nothing over the last fade_time seconds of its life; life_min / life_max = seconds a cube lasts; speed_min = slowest sideways speed as a fraction of a burst's power; up_min / up_max = upward speed as fractions of the power; gravity in m/s^2; rest_height = height a cube settles at on the ground; ground_drag = fraction of sideways speed lost per second on the ground; pop_count / pop_power = the burst when an enemy dies, in its kind's colour. First guesses from the concept prototype.",
+	"max_instances": 4000,
+	"size": 0.3,
+	"fade_time": 0.5,
+	"life_min": 0.7,
+	"life_max": 1.4,
+	"speed_min": 0.3,
+	"up_min": 0.5,
+	"up_max": 1.3,
+	"gravity": 25.0,
+	"rest_height": 0.12,
+	"ground_drag": 8.0,
+	"pop_count": 5,
+	"pop_power": 4.0
+}

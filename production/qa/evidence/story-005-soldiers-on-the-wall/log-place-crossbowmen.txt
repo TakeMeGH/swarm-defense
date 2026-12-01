@@ -1,0 +1,9 @@
+PERF t=1 fps=589 alive=142 climbed=0 logic_ms=0.11 logic_max=0.38 render_ms=0.27 at_wall=0 foot_dmg=0 spill_dmg=0
+WALL t=1 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+PERF t=2 fps=710 alive=342 climbed=0 logic_ms=0.31 logic_max=0.95 render_ms=0.33 at_wall=0 foot_dmg=0 spill_dmg=0
+SQUAD_PLACED Crossbowmen men=6 s=21.5 gold=1120 soldiers=6
+WALL t=2 on_walls=0 climbed=0 inside=0 soldiers=6 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+PERF t=3 fps=531 alive=542 climbed=0 logic_ms=0.58 logic_max=1.70 render_ms=0.39 at_wall=0 foot_dmg=0 spill_dmg=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-005-soldiers-on-the-wall/b/shot_03.png
+WALL t=3 on_walls=0 climbed=0 inside=0 soldiers=6 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+PERF t=4 fps=400 alive=738 climbed=0 logic_ms=0.89 logic_max=1.83 render_ms=0.47 at_wall=0 foot_dmg=0 spill_dmg=0

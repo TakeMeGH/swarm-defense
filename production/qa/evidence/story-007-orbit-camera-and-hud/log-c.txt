@@ -1,0 +1,28 @@
+WALL t=1 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=2 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=3 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=4 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WAVE_START wave=3 t=4.0 counts=[1300, 50, 1] seconds=12.0 sides=North+South gold=1200 wall=600
+WALL t=5 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=6 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=7 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=8 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=9 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=10 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=11 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=12 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=13 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=14 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=15 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=16 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=17 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=18 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=19 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+WALL t=20 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+GAME_OVER wave=3 t=20.3 gold=1200 kills=0 alive=1351 climbed=0
+WAVE t=21 wave=3 phase=GAME_OVER wall=0 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+WALL t=21 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-007-orbit-camera-and-hud/c/shot_22.png
+WAVE t=22 wave=3 phase=GAME_OVER wall=0 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+WALL t=22 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+BENCH_DONE t=23.0

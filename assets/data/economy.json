@@ -1,0 +1,7 @@
+{
+	"_comment": "Gold and the wall (stories 003-004; design/game-brief.md First minute, Core loop, Goal & fail state). start_gold = the balance a game starts with; kills pay their kind's gold (enemies.json). A cleared wave pays wave_clear_bonus + wave_clear_bonus_per_wave x the wave number (wave 1 pays 150, wave 5 pays 350). wall_hp = the wall's hit points at the start; at 0 the run is lost. First guesses from the concept prototype.",
+	"start_gold": 1200,
+	"wall_hp": 6000.0,
+	"wave_clear_bonus": 100,
+	"wave_clear_bonus_per_wave": 50
+}

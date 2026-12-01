@@ -1,0 +1,64 @@
+{
+	"_comment": "Layout of the star fort map (story 002). Metres and degrees; the fort sits at the origin, x east, +z south, angles 0 east and 90 south. fort: half = half-size of the square between the bastions (wall centre line); bastion_shoulder = how far from a corner along each wall its bastion starts; bastion_tip = how far the bastion point sticks out past the corner on each axis; tip_platform_radius = the round platform on each point; merlon_size = [along, height, across]. walk: half_width = walkable |lat| on the wall top; corner_blend = metres either side of a corner over which the across direction turns; bin_size = target length of one wall-walk bin along s. spots: one every spacing metres along the outer side of the wall tops at lat, kept corner_margin from a shoulder corner and tip_margin from a bastion point, plus one on each point at tip_lat; foot_out = how far past the wall's outer face a spot's ground foot point is; pad_size = [along, height, across] of the pad (its along size also sets the bins a spot covers); pick_radius = how close to a spot, on the wall-top plane, the mouse must be; damaged_color = a hovered spot whose turret is damaged. field: the square flow-field grid (half-size, cell); wall_margin = extra metres round the wall rasterised as wall; foot_offset = how far outside the wall face an enemy stands. rock_ring: inner and outer radius, each edge moved by wobble * sum of amplitude * sin(frequency * angle + phase) over its [frequency, amplitude, phase] rows; passes at side_angles_deg + pass_offsets_deg, pass_half_width metres either side; rock heights between min_height and max_height and shades within shade_range, from seed. boulders: [distance, angle in degrees, radius].",
+	"fort": {
+		"half": 20.0,
+		"bastion_shoulder": 9.0,
+		"bastion_tip": 10.0,
+		"wall_height": 5.0,
+		"wall_thickness": 8.0,
+		"tip_platform_radius": 4.8,
+		"courtyard_height": 0.3,
+		"merlon_size": [1.0, 0.8, 0.6],
+		"merlon_spacing": 2.0,
+		"wall_color": [0.72, 0.68, 0.6],
+		"tip_color": [0.66, 0.62, 0.56],
+		"merlon_color": [0.62, 0.58, 0.52],
+		"courtyard_color": [0.56, 0.53, 0.48]
+	},
+	"walk": {
+		"half_width": 3.5,
+		"corner_blend": 2.5,
+		"bin_size": 1.0
+	},
+	"spots": {
+		"spacing": 4.0,
+		"corner_margin": 2.0,
+		"tip_margin": 6.0,
+		"lat": -1.0,
+		"tip_lat": -1.5,
+		"foot_out": 0.9,
+		"pad_size": [2.4, 0.12, 2.4],
+		"pick_radius": 1.6,
+		"color": [0.42, 0.36, 0.3],
+		"hover_color": [1.0, 0.82, 0.25],
+		"occupied_color": [0.3, 0.28, 0.26],
+		"damaged_color": [0.95, 0.12, 0.08]
+	},
+	"field": {
+		"half": 125.0,
+		"flow_cell": 2.0,
+		"wall_margin": 0.4,
+		"foot_offset": 0.45,
+		"sand_color": [0.82, 0.72, 0.5]
+	},
+	"rock_ring": {
+		"inner": 62.0,
+		"outer": 70.0,
+		"wobble": 3.0,
+		"inner_waves": [[5.0, 1.0, 0.0], [13.0, 0.5, 1.0]],
+		"outer_waves": [[7.0, 1.0, 2.0]],
+		"pass_offsets_deg": [-22.0, 22.0],
+		"pass_half_width": 6.0,
+		"side_angles_deg": [-90.0, 0.0, 90.0, 180.0],
+		"color": [0.42, 0.4, 0.38],
+		"min_height": 2.0,
+		"max_height": 5.0,
+		"shade_range": [0.8, 1.1],
+		"seed": 1
+	},
+	"boulders": [
+		[52.0, -90.0, 4.0], [52.0, 0.0, 4.0], [52.0, 90.0, 4.0], [52.0, 180.0, 4.0],
+		[88.0, -135.0, 5.0], [88.0, -45.0, 5.0], [88.0, 45.0, 5.0], [88.0, 135.0, 5.0],
+		[82.0, -65.0, 3.5], [82.0, 25.0, 3.5], [82.0, 115.0, 3.5], [82.0, -155.0, 3.5]
+	]
+}

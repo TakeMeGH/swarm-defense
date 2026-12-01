@@ -1,0 +1,56 @@
+PERF t=1 fps=637 alive=0 climbed=0 logic_ms=0.02 logic_max=0.10 render_ms=0.28 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=1 wave=2 phase=BUILD wall=600 gold=1200 kills=0 alive=0 spawned=0 sides=North+South
+PERF t=2 fps=1101 alive=0 climbed=0 logic_ms=0.02 logic_max=0.07 render_ms=0.27 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=2 wave=2 phase=BUILD wall=600 gold=1200 kills=0 alive=0 spawned=0 sides=North+South
+PERF t=3 fps=1100 alive=0 climbed=0 logic_ms=0.02 logic_max=0.12 render_ms=0.27 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=3 wave=2 phase=BUILD wall=600 gold=1200 kills=0 alive=0 spawned=0 sides=North+South
+PERF t=4 fps=1102 alive=0 climbed=0 logic_ms=0.02 logic_max=0.11 render_ms=0.28 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=4 wave=2 phase=BUILD wall=600 gold=1200 kills=0 alive=0 spawned=0 sides=North+South
+WAVE_START wave=3 t=4.0 counts=[1300, 50, 1] seconds=12.0 sides=North+South gold=1200 wall=600
+PERF t=5 fps=958 alive=97 climbed=0 logic_ms=0.07 logic_max=0.34 render_ms=0.29 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=5 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=115 spawned=115 sides=North+South
+PERF t=6 fps=760 alive=209 climbed=0 logic_ms=0.22 logic_max=0.58 render_ms=0.35 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=6 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=227 spawned=227 sides=North+South
+PERF t=7 fps=681 alive=322 climbed=0 logic_ms=0.34 logic_max=0.95 render_ms=0.37 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=7 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=339 spawned=339 sides=North+South
+PERF t=8 fps=604 alive=436 climbed=0 logic_ms=0.49 logic_max=1.49 render_ms=0.41 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=8 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=452 spawned=452 sides=North+South
+PERF t=9 fps=534 alive=547 climbed=0 logic_ms=0.64 logic_max=1.43 render_ms=0.44 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=9 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=564 spawned=564 sides=North+South
+PERF t=10 fps=498 alive=660 climbed=0 logic_ms=0.76 logic_max=1.20 render_ms=0.45 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=10 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=676 spawned=676 sides=North+South
+PERF t=11 fps=440 alive=773 climbed=0 logic_ms=0.93 logic_max=1.43 render_ms=0.50 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=11 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=790 spawned=790 sides=North+South
+PERF t=12 fps=396 alive=885 climbed=0 logic_ms=1.08 logic_max=2.53 render_ms=0.53 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=12 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=902 spawned=902 sides=North+South
+PERF t=13 fps=327 alive=997 climbed=0 logic_ms=1.35 logic_max=2.26 render_ms=0.62 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=13 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=1014 spawned=1014 sides=North+South
+PERF t=14 fps=335 alive=1108 climbed=0 logic_ms=1.42 logic_max=2.36 render_ms=0.62 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=14 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=1127 spawned=1127 sides=North+South
+PERF t=15 fps=234 alive=1223 climbed=0 logic_ms=1.96 logic_max=4.17 render_ms=0.79 at_wall=0 foot_dmg=0 spill_dmg=0
+WAVE t=15 wave=3 phase=WAVE wall=600 gold=1200 kills=0 alive=1239 spawned=1239 sides=North+South
+PERF t=16 fps=225 alive=1334 climbed=0 logic_ms=2.19 logic_max=5.28 render_ms=0.85 at_wall=4 foot_dmg=2 spill_dmg=0
+WAVE t=16 wave=3 phase=WAVE wall=596 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=17 fps=270 alive=1351 climbed=0 logic_ms=1.93 logic_max=4.67 render_ms=0.74 at_wall=22 foot_dmg=26 spill_dmg=0
+WAVE t=17 wave=3 phase=WAVE wall=566 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=18 fps=280 alive=1351 climbed=0 logic_ms=1.87 logic_max=3.43 render_ms=0.71 at_wall=55 foot_dmg=104 spill_dmg=0
+WAVE t=18 wave=3 phase=WAVE wall=478 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=19 fps=282 alive=1351 climbed=0 logic_ms=1.80 logic_max=2.82 render_ms=0.68 at_wall=97 foot_dmg=256 spill_dmg=0
+WAVE t=19 wave=3 phase=WAVE wall=312 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=20 fps=266 alive=1351 climbed=0 logic_ms=1.92 logic_max=2.86 render_ms=0.71 at_wall=136 foot_dmg=492 spill_dmg=0
+WAVE t=20 wave=3 phase=WAVE wall=65 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+GAME_OVER wave=3 t=20.2 gold=1200 kills=0 alive=1351 climbed=0
+PERF t=21 fps=976 alive=1351 climbed=0 logic_ms=3.54 logic_max=4.21 render_ms=0.71 at_wall=149 foot_dmg=600 spill_dmg=0
+WAVE t=21 wave=3 phase=GAME_OVER wall=0 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=22 fps=1504 alive=1351 climbed=0 logic_ms=3.71 logic_max=3.71 render_ms=0.71 at_wall=149 foot_dmg=600 spill_dmg=0
+WAVE t=22 wave=3 phase=GAME_OVER wall=0 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=23 fps=1543 alive=1351 climbed=0 logic_ms=3.71 logic_max=3.71 render_ms=0.71 at_wall=149 foot_dmg=600 spill_dmg=0
+WAVE t=23 wave=3 phase=GAME_OVER wall=0 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=24 fps=1463 alive=1351 climbed=0 logic_ms=3.71 logic_max=3.71 render_ms=0.71 at_wall=149 foot_dmg=600 spill_dmg=0
+WAVE t=24 wave=3 phase=GAME_OVER wall=0 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=25 fps=1507 alive=1351 climbed=0 logic_ms=3.71 logic_max=3.71 render_ms=0.71 at_wall=149 foot_dmg=600 spill_dmg=0
+WAVE t=25 wave=3 phase=GAME_OVER wall=0 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=26 fps=1454 alive=1351 climbed=0 logic_ms=3.71 logic_max=3.71 render_ms=0.71 at_wall=149 foot_dmg=600 spill_dmg=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-004-waves-gold-wall-hp/c/shot_26.png
+WAVE t=26 wave=3 phase=GAME_OVER wall=0 gold=1200 kills=0 alive=1351 spawned=1351 sides=North+South
+PERF t=27 fps=1395 alive=1351 climbed=0 logic_ms=3.71 logic_max=3.71 render_ms=0.71 at_wall=149 foot_dmg=600 spill_dmg=0

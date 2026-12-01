@@ -1,0 +1,31 @@
+PERF t=1 fps=479 alive=155 climbed=0 logic_ms=0.12 logic_max=0.47 render_ms=0.28 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=1 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=2 fps=553 alive=352 climbed=0 logic_ms=0.31 logic_max=0.74 render_ms=0.31 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=2 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=3 fps=408 alive=553 climbed=0 logic_ms=0.61 logic_max=1.31 render_ms=0.39 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=3 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=4 fps=367 alive=751 climbed=0 logic_ms=0.85 logic_max=1.42 render_ms=0.44 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=4 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=5 fps=317 alive=949 climbed=0 logic_ms=1.13 logic_max=2.88 render_ms=0.49 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=5 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=6 fps=273 alive=1149 climbed=0 logic_ms=1.43 logic_max=2.09 render_ms=0.56 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=6 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=7 fps=245 alive=1348 climbed=0 logic_ms=1.70 logic_max=2.79 render_ms=0.61 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=7 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=8 fps=221 alive=1546 climbed=0 logic_ms=2.00 logic_max=2.86 render_ms=0.68 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=8 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=9 fps=204 alive=1748 climbed=0 logic_ms=2.24 logic_max=3.55 render_ms=0.72 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=9 pours=0 blade_cuts=0 rocks=0 rock_hits=0 cooldown=0.0
+PERF t=10 fps=176 alive=1941 climbed=0 logic_ms=2.63 logic_max=5.20 render_ms=0.82 at_wall=0 foot_dmg=0 spill_dmg=0
+ROCKS_DROPPED t=10.0 at=42.0,31.0 rocks=7 drops=1
+TOOLS t=10 pours=0 blade_cuts=0 rocks=1 rock_hits=0 cooldown=10.0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/d/shot_10.png
+PERF t=11 fps=148 alive=2130 climbed=0 logic_ms=2.91 logic_max=5.46 render_ms=0.87 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=11 pours=0 blade_cuts=0 rocks=1 rock_hits=5 cooldown=9.0
+PERF t=12 fps=156 alive=2323 climbed=0 logic_ms=3.12 logic_max=4.30 render_ms=0.90 at_wall=0 foot_dmg=0 spill_dmg=0
+TOOLS t=12 pours=0 blade_cuts=0 rocks=1 rock_hits=5 cooldown=8.0
+ROCKS_REFUSED t=12.5 Rocks ready in 8 s
+PERF t=13 fps=157 alive=2511 climbed=0 logic_ms=3.14 logic_max=3.92 render_ms=0.88 at_wall=11 foot_dmg=7 spill_dmg=0
+TOOLS t=13 pours=0 blade_cuts=0 rocks=1 rock_hits=5 cooldown=7.0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-006-wall-foot-tools/d/shot_13.png
+PERF t=14 fps=132 alive=2697 climbed=0 logic_ms=3.65 logic_max=5.11 render_ms=1.01 at_wall=24 foot_dmg=45 spill_dmg=0

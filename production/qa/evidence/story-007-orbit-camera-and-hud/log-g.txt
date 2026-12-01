@@ -1,0 +1,5 @@
+BUILD_REFUSED Not enough gold for Ballista (110 g)
+WALL t=1 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-007-orbit-camera-and-hud/g/shot_02.png
+WALL t=2 on_walls=0 climbed=0 inside=0 soldiers=0 lost=0 stabs=0 blows=0 bolts=0 smashed=0
+BENCH_DONE t=3.0

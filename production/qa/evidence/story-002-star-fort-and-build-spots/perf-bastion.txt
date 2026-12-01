@@ -1,0 +1,22 @@
+PERF t=1 fps=716 alive=180 climbed=0 logic_ms=0.12 logic_max=0.28 render_ms=0.27 at_wall=0 foot_dmg=0 spill_dmg=0
+SPOT_CLICKED 6 s=32.0 lat=-1.0
+PERF t=2 fps=825 alive=380 climbed=0 logic_ms=0.30 logic_max=0.64 render_ms=0.32 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=3 fps=677 alive=578 climbed=0 logic_ms=0.51 logic_max=1.17 render_ms=0.38 at_wall=0 foot_dmg=0 spill_dmg=0
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-002-star-fort-and-build-spots/r2/shot_03.png
+PERF t=4 fps=415 alive=779 climbed=0 logic_ms=0.86 logic_max=1.93 render_ms=0.50 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=5 fps=436 alive=977 climbed=0 logic_ms=1.01 logic_max=2.60 render_ms=0.50 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=6 fps=416 alive=1175 climbed=0 logic_ms=1.16 logic_max=2.18 render_ms=0.52 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=7 fps=314 alive=1372 climbed=0 logic_ms=1.59 logic_max=2.43 render_ms=0.65 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=8 fps=290 alive=1571 climbed=0 logic_ms=1.79 logic_max=3.35 render_ms=0.69 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=9 fps=263 alive=1774 climbed=0 logic_ms=2.06 logic_max=3.59 render_ms=0.75 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=10 fps=269 alive=1970 climbed=0 logic_ms=2.11 logic_max=3.25 render_ms=0.73 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=11 fps=237 alive=2172 climbed=0 logic_ms=2.43 logic_max=5.18 render_ms=0.81 at_wall=0 foot_dmg=0 spill_dmg=0
+PERF t=12 fps=224 alive=2370 climbed=0 logic_ms=2.63 logic_max=5.99 render_ms=0.85 at_wall=10 foot_dmg=5 spill_dmg=0
+PERF t=13 fps=216 alive=2570 climbed=0 logic_ms=2.77 logic_max=5.43 render_ms=0.88 at_wall=61 foot_dmg=74 spill_dmg=0
+PERF t=14 fps=189 alive=2767 climbed=0 logic_ms=3.20 logic_max=3.81 render_ms=0.99 at_wall=105 foot_dmg=230 spill_dmg=0
+PERF t=15 fps=176 alive=2968 climbed=0 logic_ms=3.48 logic_max=7.35 render_ms=1.05 at_wall=177 foot_dmg=526 spill_dmg=0
+PERF t=16 fps=168 alive=3167 climbed=0 logic_ms=3.69 logic_max=6.04 render_ms=1.10 at_wall=238 foot_dmg=931 spill_dmg=0
+PERF t=17 fps=169 alive=3186 climbed=0 logic_ms=3.83 logic_max=7.75 render_ms=1.13 at_wall=293 foot_dmg=1470 spill_dmg=0
+PERF t=18 fps=173 alive=3184 climbed=2 logic_ms=3.80 logic_max=4.96 render_ms=1.12 at_wall=353 foot_dmg=2125 spill_dmg=60
+SHOT E:/GodotProject/swarm-defense/production/qa/evidence/story-002-star-fort-and-build-spots/r2/shot_18.png
+PERF t=19 fps=159 alive=3178 climbed=8 logic_ms=3.93 logic_max=7.27 render_ms=1.14 at_wall=402 foot_dmg=2871 spill_dmg=240
