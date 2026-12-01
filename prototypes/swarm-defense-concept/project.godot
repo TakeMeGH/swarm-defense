@@ -1,0 +1,21 @@
+; PROTOTYPE - NOT FOR PRODUCTION
+; Question: Does holding a castle wall against a 1,000+ swarm with a mix of turrets and troops feel tense and powerful?
+; Date: 2026-12-01
+
+config_version=5
+
+[application]
+
+config/name="swarm-defense-concept (prototype)"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=1
